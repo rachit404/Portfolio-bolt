@@ -125,6 +125,7 @@ export type Project = {
   tech: string[];
   github: string;
   live: string;
+  image: string;
 };
 
 export const projects: Project[] = [
@@ -144,6 +145,7 @@ export const projects: Project[] = [
     tech: ["React", "Flask", "REST APIs", "TF-IDF", "Cosine Similarity", "Groq"],
     github: "#",
     live: "#",
+    image: "https://images.pexels.com/photos/1640772/pexels-photo-1640772.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   },
   {
     id: "chatwebapp",
@@ -160,6 +162,7 @@ export const projects: Project[] = [
     tech: ["MongoDB", "Express", "React", "Node.js", "Socket.IO", "Zustand", "Cloudinary", "JWT"],
     github: "#",
     live: "#",
+    image: "https://images.pexels.com/photos/4047/network-cloud-connection-white-white-4047.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   },
   {
     id: "chronosense",
@@ -175,6 +178,7 @@ export const projects: Project[] = [
     tech: ["Python", "LSTM", "SARIMA", "RAG", "Vector Storage"],
     github: "#",
     live: "#",
+    image: "https://images.pexels.com/photos/590016/pexels-photo-590016.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   },
   {
     id: "code-editor",
@@ -191,6 +195,7 @@ export const projects: Project[] = [
     tech: ["React", "Vite", "CodeMirror", "Local Storage"],
     github: "#",
     live: "#",
+    image: "https://images.pexels.com/photos/270404/pexels-photo-270404.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
   },
 ];
 
@@ -212,6 +217,7 @@ export const education = [
     degree: "BTech in Artificial Intelligence & Data Science",
     period: "2022 - Present",
     score: "CGPA: 9.2",
+    image: "https://images.pexels.com/photos/207684/pexels-photo-207684.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     courses: [
       "Operating Systems",
       "Data Structures",
@@ -229,6 +235,7 @@ export const education = [
     degree: "HSC Board",
     period: "2022",
     score: "Percentage: 71",
+    image: "https://images.pexels.com/photos/267885/pexels-photo-267885.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     courses: [],
   },
   {
@@ -236,6 +243,7 @@ export const education = [
     degree: "ICSE Board",
     period: "2020",
     score: "Percentage: 96.4",
+    image: "https://images.pexels.com/photos/5212343/pexels-photo-5212343.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     courses: [],
   },
 ];
